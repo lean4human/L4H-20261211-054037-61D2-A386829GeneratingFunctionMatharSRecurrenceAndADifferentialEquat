@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-054037-61D2-A386829GeneratingFunctionMatharSRecurrenceAndADifferentialEquat",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $a_n=\\sum_{k=0}^{n}3^k2^{n-k}\\binom{2n+1}{k}\\binom{2n-k}{n-k}$ for $n\\ge0$ and $A(z)=\\sum_{n\\ge0}a_nz^n\\in\\mathbb Q[[z]]$. Let $C=(1-20z)^{-1/2}$ be the unique series with constant coefficient $1$ and $C^2(1-20z)=1$. Then (i) $A(z)=(7C-3)/(4+18z)$, i.e. $(4+18z)A=7C-3$; (ii) $2na_n+(20-31n)a_{n-1}+90(1-2n)a_{n-2}=0$ for every integer $n\\ge2$; (iii) $(2-31z-180z^2)A''-(42+630z)A'-270A=0$ as formal power series (a nonzero homogeneous linear ODE, so $A$ is D-finite).",
+          "title": "A386829: generating function, Mathar's recurrence and a differential equation",
+          "value": "The sequence A386829 is given by an explicit binomial sum, and R. J. Mathar conjectured in the OEIS a three-term recurrence with polynomial coefficients and D-finiteness. A closed generating function settles both and makes the sequence easy to analyse.\n\nThe sum is placed in a two-weight family whose generating function is algebraic via Lagrange inversion, which yields that, for each positive index, four times the term plus eighteen times the preceding term equals seven times the product of the corresponding power of five and the central binomial coefficient at that index. This gives the generating function. Since the inverse square root of one minus twenty times the variable has the property that its derivative, multiplied by the difference between one and twenty times the variable, equals ten times the series itself, differentiating gives the recurrence from index two onward (at index one the relation is inhomogeneous) and the second-order ODE."
+        },
+        "zh": {
+          "statement": "设 $a_n=\\sum_{k=0}^{n}3^k2^{n-k}\\binom{2n+1}{k}\\binom{2n-k}{n-k}$($n\\ge0$),$A(z)=\\sum_{n\\ge0}a_nz^n\\in\\mathbb Q[[z]]$。设 $C=(1-20z)^{-1/2}$ 为常数项为 $1$ 且满足 $C^2(1-20z)=1$ 的唯一形式幂级数。则:(i) $A(z)=(7C-3)/(4+18z)$,即 $(4+18z)A=7C-3$;(ii) 对每个整数 $n\\ge2$,$2na_n+(20-31n)a_{n-1}+90(1-2n)a_{n-2}=0$;(iii) 作为形式幂级数,$(2-31z-180z^2)A''-(42+630z)A'-270A=0$(非零齐次线性微分方程,故 $A$ 是 D-有限的)。",
+          "title": "A386829:生成函数、Mathar 递推式与微分方程",
+          "value": "序列 A386829 由显式二项和给出。R. J. Mathar 在 OEIS 中猜想它满足系数为多项式的三项递推式且是 D-有限的。封闭形式的生成函数同时解决这两点,并便于分析该序列。\n\n将该和式嵌入一个两权重族,其生成函数经 Lagrange 反演为代数函数,由此得到:对每个正下标,该项的四倍加上前一项的十八倍,等于五的相应次幂与该下标处中心二项式系数之积的七倍,从而得到生成函数。由于一与二十倍变量之差的负二分之一次幂这一级数满足:其导数与一和二十倍变量之差的乘积等于该级数自身的十倍,求导即得自下标二起成立的递推式(下标为一时关系为非齐次)以及二阶微分方程。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 32–33, 44–56",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang. The sequence is due to S. Manyama; the recurrence and D-finiteness were conjectured by R. J. Mathar (OEIS A386829, FORMULA 5). The proof uses Lagrange inversion as in Gessel and Stanley's notion of D-finiteness.",
+        "revision": "1590612aa8474954f564aeb51c6c07f83722f6ad",
+        "sha256": "a722d0a75524580834637f64536cec7ce3f7600effc55f525754c4233a7876eb"
+      },
+      "state": "preparing",
+      "target_digest": "4df760c52154c73a13834eda835877e30b1ceef8195786605f952cacab8ca76b"
+    }
+  }
 }
